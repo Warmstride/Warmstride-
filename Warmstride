@@ -1,0 +1,300 @@
+export default function WarmstrideWebsite() {
+  const benefits = [
+    {
+      title: "Even, room-wide warmth",
+      text: "Heat rises gently from the floor for a more balanced, comfortable temperature in every corner of the room.",
+      icon: "◌",
+    },
+    {
+      title: "Energy-conscious comfort",
+      text: "Designed to work efficiently at lower temperatures, helping homeowners create a smarter heating setup.",
+      icon: "⌁",
+    },
+    {
+      title: "Works under modern finishes",
+      text: "Suitable for tile, stone, vinyl, laminate, and engineered wood with the right specification.",
+      icon: "▣",
+    },
+    {
+      title: "Clean design freedom",
+      text: "No bulky radiators on walls, giving you more flexibility for furniture layouts and interior styling.",
+      icon: "△",
+    },
+  ];
+
+  const steps = [
+    {
+      title: "1. Free consultation",
+      text: "Tell us about your renovation, new build, or retrofit and we’ll recommend a system to match your space.",
+    },
+    {
+      title: "2. Tailored system design",
+      text: "We help size the system, outline controls, and advise on floor build-up for dependable performance.",
+    },
+    {
+      title: "3. Professional installation",
+      text: "Your Warmstride system is installed carefully and prepared for a clean handover.",
+    },
+    {
+      title: "4. Ongoing support",
+      text: "From setup to aftercare, we’re here to help you get the best from your heating system.",
+    },
+  ];
+
+  const rooms = ["Bathrooms", "Kitchens", "Living spaces", "Conservatories", "Extensions", "Whole-home systems"];
+
+  return (
+    <div className="min-h-screen bg-neutral-950 text-white">
+      <section className="relative overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(251,146,60,0.22),transparent_30%),radial-gradient(circle_at_left,rgba(249,115,22,0.12),transparent_28%)]" />
+        <div className="relative mx-auto max-w-7xl px-6 py-6 lg:px-10">
+          <header className="flex items-center justify-between rounded-full border border-white/10 bg-white/5 px-5 py-3 backdrop-blur">
+            <div className="flex items-center gap-3">
+              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-orange-500/20 text-lg font-semibold text-orange-300 shadow-lg shadow-orange-500/10">
+                W
+              </div>
+              <div>
+                <p className="text-lg font-semibold tracking-tight">Warmstride</p>
+                <p className="text-xs text-white/60">Underfloor Heating</p>
+              </div>
+            </div>
+            <nav className="hidden items-center gap-8 text-sm text-white/75 md:flex">
+              <a href="#benefits" className="transition hover:text-white">Benefits</a>
+              <a href="#solutions" className="transition hover:text-white">Solutions</a>
+              <a href="#process" className="transition hover:text-white">Process</a>
+              <a href="#contact" className="transition hover:text-white">Contact</a>
+            </nav>
+            <a
+              href="#contact"
+              className="rounded-full bg-orange-500 px-4 py-2 text-sm font-medium text-white transition hover:bg-orange-400"
+            >
+              Get a quote
+            </a>
+          </header>
+
+          <div className="grid items-center gap-14 py-20 lg:grid-cols-[1.15fr_0.85fr] lg:py-28">
+            <div>
+              <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-orange-400/25 bg-orange-400/10 px-4 py-2 text-sm text-orange-200">
+                <span className="h-2 w-2 rounded-full bg-orange-400" />
+                Designed for modern homes and renovations
+              </div>
+              <h1 className="max-w-3xl text-5xl font-semibold leading-tight tracking-tight sm:text-6xl">
+                Comfortable warmth from the ground up.
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-white/70">
+                Warmstride supplies and installs underfloor heating systems that bring cleaner aesthetics,
+                consistent comfort, and efficient heat distribution to homes and commercial spaces.
+              </p>
+              <div className="mt-10 flex flex-wrap gap-4">
+                <a
+                  href="#contact"
+                  className="rounded-full bg-orange-500 px-6 py-3 text-sm font-semibold text-white transition hover:bg-orange-400"
+                >
+                  Book your consultation
+                </a>
+                <a
+                  href="#solutions"
+                  className="rounded-full border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
+                >
+                  Explore solutions
+                </a>
+              </div>
+              <div className="mt-12 grid max-w-2xl grid-cols-1 gap-4 sm:grid-cols-3">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <p className="text-3xl font-semibold">Low-profile</p>
+                  <p className="mt-2 text-sm text-white/60">Systems suited to both retrofit and new build projects.</p>
+                </div>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <p className="text-3xl font-semibold">Smart control</p>
+                  <p className="mt-2 text-sm text-white/60">Room-by-room comfort with responsive thermostat options.</p>
+                </div>
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <p className="text-3xl font-semibold">Expert support</p>
+                  <p className="mt-2 text-sm text-white/60">Guidance from specification to installation and aftercare.</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="relative">
+              <div className="absolute -inset-8 rounded-[2rem] bg-orange-500/10 blur-3xl" />
+              <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-gradient-to-br from-neutral-900 via-neutral-900 to-orange-950/60 p-6 shadow-2xl shadow-black/40">
+                <div className="rounded-[1.5rem] border border-white/10 bg-neutral-950/80 p-6">
+                  <div className="flex items-center justify-between border-b border-white/10 pb-5">
+                    <div>
+                      <p className="text-sm text-white/55">Featured system</p>
+                      <h2 className="mt-1 text-2xl font-semibold">Warmstride Flow</h2>
+                    </div>
+                    <div className="rounded-full border border-orange-400/25 bg-orange-400/10 px-3 py-1 text-xs text-orange-200">
+                      Water & electric options
+                    </div>
+                  </div>
+
+                  <div className="mt-6 space-y-4">
+                    <div className="rounded-2xl bg-white/5 p-4">
+                      <p className="text-sm text-white/55">Best for</p>
+                      <p className="mt-1 font-medium">Bathrooms, kitchens, extensions, open-plan living</p>
+                    </div>
+                    <div className="grid gap-4 sm:grid-cols-2">
+                      <div className="rounded-2xl bg-white/5 p-4">
+                        <p className="text-sm text-white/55">Installation</p>
+                        <p className="mt-1 font-medium">New build or retrofit-ready</p>
+                      </div>
+                      <div className="rounded-2xl bg-white/5 p-4">
+                        <p className="text-sm text-white/55">Controls</p>
+                        <p className="mt-1 font-medium">Programmable smart thermostats</p>
+                      </div>
+                    </div>
+                    <div className="rounded-2xl border border-orange-400/20 bg-orange-400/10 p-4 text-sm text-orange-100">
+                      A premium heating experience that pairs discreet design with day-to-day comfort.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="benefits" className="mx-auto max-w-7xl px-6 py-20 lg:px-10">
+        <div className="mb-12 max-w-2xl">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">Why choose Warmstride</p>
+          <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">Heating that feels better and looks better.</h2>
+          <p className="mt-4 text-white/65">
+            Warmstride systems are designed to improve comfort while complementing contemporary living spaces.
+          </p>
+        </div>
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {benefits.map((item) => (
+            <div key={item.title} className="rounded-[1.75rem] border border-white/10 bg-white/[0.03] p-6 shadow-lg shadow-black/20">
+              <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-orange-500/15 text-xl text-orange-200">
+                {item.icon}
+              </div>
+              <h3 className="text-xl font-semibold tracking-tight">{item.title}</h3>
+              <p className="mt-3 text-sm leading-7 text-white/65">{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section id="solutions" className="border-y border-white/10 bg-white/[0.03]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-20 lg:grid-cols-[0.9fr_1.1fr] lg:px-10">
+          <div>
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">Solutions</p>
+            <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">
+              Tailored systems for every kind of room.
+            </h2>
+            <p className="mt-4 max-w-xl text-white/65">
+              Whether you’re upgrading a single bathroom or planning a full-property installation, Warmstride helps
+              you choose a solution aligned with your floor finish, heat source, and project timeline.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              {rooms.map((room) => (
+                <span key={room} className="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-sm text-white/80">
+                  {room}
+                </span>
+              ))}
+            </div>
+          </div>
+          <div className="grid gap-6 md:grid-cols-2">
+            <div className="rounded-[1.75rem] border border-white/10 bg-neutral-900 p-6">
+              <p className="text-sm text-orange-300">Electric underfloor heating</p>
+              <h3 className="mt-3 text-2xl font-semibold">Fast, flexible installation</h3>
+              <p className="mt-4 text-sm leading-7 text-white/65">
+                A popular choice for smaller rooms and renovations, with low-profile mats or cables that make it easy
+                to add luxury warmth where it matters most.
+              </p>
+            </div>
+            <div className="rounded-[1.75rem] border border-white/10 bg-neutral-900 p-6">
+              <p className="text-sm text-orange-300">Hydronic systems</p>
+              <h3 className="mt-3 text-2xl font-semibold">Efficient whole-home comfort</h3>
+              <p className="mt-4 text-sm leading-7 text-white/65">
+                Ideal for larger areas and new builds, circulating warm water through pipework beneath the floor for a
+                highly comfortable and scalable heating solution.
+              </p>
+            </div>
+            <div className="rounded-[1.75rem] border border-white/10 bg-neutral-900 p-6 md:col-span-2">
+              <p className="text-sm text-orange-300">Controls & zoning</p>
+              <h3 className="mt-3 text-2xl font-semibold">Smarter comfort, room by room</h3>
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-white/65">
+                Combine your Warmstride system with programmable thermostats and zoning controls for precise schedules,
+                responsive comfort, and improved day-to-day energy management.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" className="mx-auto max-w-7xl px-6 py-20 lg:px-10">
+        <div className="mb-12 max-w-2xl">
+          <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">Our process</p>
+          <h2 className="mt-4 text-3xl font-semibold tracking-tight sm:text-4xl">A straightforward path to better heating.</h2>
+        </div>
+        <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+          {steps.map((step) => (
+            <div key={step.title} className="rounded-[1.75rem] border border-white/10 bg-white/[0.03] p-6">
+              <h3 className="text-xl font-semibold tracking-tight">{step.title}</h3>
+              <p className="mt-4 text-sm leading-7 text-white/65">{step.text}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-6 pb-20 lg:px-10">
+        <div className="grid gap-6 lg:grid-cols-[1fr_0.85fr]">
+          <div className="rounded-[2rem] border border-white/10 bg-gradient-to-br from-orange-500/15 to-white/5 p-8">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-200">For homeowners, developers, and renovators</p>
+            <h2 className="mt-4 max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl">
+              Bring premium warmth into every step of the customer journey.
+            </h2>
+            <p className="mt-4 max-w-2xl text-white/70">
+              From first advice to finished installation, Warmstride combines practical expertise with a polished,
+              high-comfort result.
+            </p>
+          </div>
+
+          <div id="contact" className="rounded-[2rem] border border-white/10 bg-neutral-900 p-8">
+            <p className="text-sm font-medium uppercase tracking-[0.2em] text-orange-300">Contact Warmstride</p>
+            <h2 className="mt-4 text-3xl font-semibold tracking-tight">Request a quote</h2>
+            <p className="mt-4 text-white/65">
+              Tell us about your project and we’ll help you find the right underfloor heating system.
+            </p>
+            <form className="mt-8 space-y-4">
+              <input
+                type="text"
+                placeholder="Your name"
+                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-white placeholder:text-white/35 outline-none transition focus:border-orange-400/40"
+              />
+              <input
+                type="email"
+                placeholder="Email address"
+                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-white placeholder:text-white/35 outline-none transition focus:border-orange-400/40"
+              />
+              <textarea
+                rows={5}
+                placeholder="Tell us about your project"
+                className="w-full rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-white placeholder:text-white/35 outline-none transition focus:border-orange-400/40"
+              />
+              <button
+                type="button"
+                className="w-full rounded-2xl bg-orange-500 px-5 py-3 font-semibold text-white transition hover:bg-orange-400"
+              >
+                Send enquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer className="border-t border-white/10 px-6 py-8 lg:px-10">
+        <div className="mx-auto flex max-w-7xl flex-col gap-4 text-sm text-white/50 md:flex-row md:items-center md:justify-between">
+          <p>© 2026 Warmstride Underfloor Heating. All rights reserved.</p>
+          <div className="flex gap-5">
+            <a href="#" className="transition hover:text-white">Privacy</a>
+            <a href="#" className="transition hover:text-white">Terms</a>
+            <a href="#contact" className="transition hover:text-white">Contact</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+}
